@@ -12,4 +12,19 @@ the top level *init.lua* determines what plugins will be loaded.
 
 ## Loaded Plugins
 The following Plugins are used:
+### Dashboards
 - [Alpha-nvim](https://github.com/goolord/alpha-nvim)
+- [Dashboard-nvim]()
+### LSP & Completion
+
+### Colour Schemes
+
+### Git specific
+
+### Telescope
+
+### Editor tools
+
+### UI customisation
+
+###
