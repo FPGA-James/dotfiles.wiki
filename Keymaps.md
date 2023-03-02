@@ -1,1 +1,1 @@
-t
+You can see more key bindings in "lua/$USER/core/keymaps.lua"
